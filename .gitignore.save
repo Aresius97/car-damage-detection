@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+*.egg-info/
+
+# ============================================
+# LARGE FILES - DO NOT UPLOAD TO GITHUB
+# ============================================
+
+# All images (your dataset)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+
+# Model weights (too large!)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.pkl
+*.pickle
+
+# Training outputs
+car_damage_training/
+runs/
+wandb/
+
+# Data directories
+data/train/
+data/val/
+data/test/
+data_yolo/
+
+# Results
+results/
+
+# ============================================
+
+# Keep only folder structure
+!data/.gitkeep
+!data/train/.gitkeep
+!data/val/.gitkeep
+!data_yolo/.gitkeep
+!results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs
+*.log
+*.csv
